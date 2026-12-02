@@ -4,8 +4,6 @@ Software engineer from Brazil, building digital products at the intersection of 
 
 I'm drawn to the part of a product nobody sees from the outside: how the data is modeled, how auth actually works, what happens when something fails. Most of what's here started as a real problem I wanted to solve, for people I know.
 
-**Now:** building [Num Li](https://github.com/anabxms/num-li), a platform for book clubs.
-
 <br>
 
 ### Tools
