@@ -52,6 +52,14 @@ I'm drawn to the part of a product nobody sees from the outside: how the data is
 
 <br>
 
+### A little about me
+
+I love technology that creates real impact, collaborative environments, and products designed with empathy.
+
+Outside coding, you'll probably find me exploring cities, reading, crocheting, or appreciating good design.
+
+<br>
+
 ### Find me
 
 [LinkedIn](https://www.linkedin.com/in/anabxms/) &nbsp;·&nbsp; [Behance](https://www.behance.net/abxms) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/anabia.jpg/) &nbsp;·&nbsp; [E-mail](mailto:anabxms@gmail.com)
