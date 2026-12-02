@@ -1,58 +1,52 @@
-# Hi there 👋🏽 I'm Ana Beatriz
+### Hi, I'm Ana Beatriz
 
-Software Engineer from Brazil building digital products at the intersection of **engineering, AI automation, and user experience**.
+Software engineer from Brazil, building digital products at the intersection of engineering, automation and product thinking.
 
-I have experience working with international teams and clients, building and maintaining applications using **React, TypeScript, Ruby on Rails, and Python**.
+I'm drawn to the part of a product nobody sees from the outside — how the data is modeled, how auth actually works, what happens when something fails. Most of what's here started as a real problem I wanted to solve, for people I know.
 
-Currently, I'm exploring how **Generative AI can improve software development and business automation**, from LLM-assisted workflows to modernizing RPA solutions.
+**Now:** working on [Num Li](https://github.com/anabxms/num-li), a platform for book clubs, and on [Milheirinho](https://github.com/anabxms/milheirinho), a tool that decides whether it's worth buying or transferring airline miles.
 
-I enjoy working between engineering, product, and design — translating real problems into simple, meaningful solutions.
-
-🌎 Based in Brazil  
-💻 Software Engineer @ Coforge (formerly Encora)  
-🧠 Interested in AI, automation, product engineering, and inclusive technology  
-🌱 Always learning and building
-
----
-
-## Connect with me
-
-[![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=%20&color=pink&logo=LinkedIn&style=flat-square&logoColor=white)](https://www.linkedin.com/in/anabxms/)
-[![Behance](https://img.shields.io/static/v1?label=Behance&message=%20&color=pink&logo=Behance&style=flat-square&logoColor=white)](https://www.behance.net/abxms)
-[![Instagram](https://img.shields.io/static/v1?label=Instagram&message=%20&color=pink&logo=Instagram&style=flat-square&logoColor=white)](https://www.instagram.com/anabia.jpg/)
-[![Email](https://img.shields.io/static/v1?label=email&message=%20&color=pink&logo=gmail&style=flat-square&logoColor=white)](mailto:anabxms@gmail.com)
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-![React](https://img.shields.io/badge/React-grey?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-grey?style=flat-square&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-grey?style=flat-square&logo=javascript)
-![Next.js](https://img.shields.io/badge/Next.js-grey?style=flat-square&logo=next.js)
-
-### Backend
-![Ruby](https://img.shields.io/badge/Ruby-grey?style=flat-square&logo=ruby)
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-grey?style=flat-square&logo=rubyonrails)
-![Python](https://img.shields.io/badge/Python-grey?style=flat-square&logo=python)
-![Java](https://img.shields.io/badge/Java-grey?style=flat-square&logo=openjdk)
-
-### AI & Automation
-![LLMs](https://img.shields.io/badge/LLMs-grey?style=flat-square)
-![Generative AI](https://img.shields.io/badge/Generative_AI-grey?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-grey?style=flat-square&logo=playwright)
-![UiPath](https://img.shields.io/badge/UiPath-grey?style=flat-square)
+<br>
 
 ### Tools
-![Git](https://img.shields.io/badge/Git-grey?style=flat-square&logo=git)
-![Docker](https://img.shields.io/badge/Docker-grey?style=flat-square&logo=docker)
-![Jira](https://img.shields.io/badge/Jira-grey?style=flat-square&logo=jira)
 
----
+<table>
+  <tr><td><b>Languages</b></td><td>TypeScript &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; Python &nbsp;/&nbsp; Ruby &nbsp;/&nbsp; Java</td></tr>
+  <tr><td><b>Frontend</b></td><td>React &nbsp;/&nbsp; Next.js</td></tr>
+  <tr><td><b>Backend</b></td><td>Ruby on Rails &nbsp;/&nbsp; Fastify &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT auth</td></tr>
+  <tr><td><b>Databases</b></td><td>PostgreSQL &nbsp;/&nbsp; Prisma &nbsp;/&nbsp; Redis</td></tr>
+  <tr><td><b>Automation</b></td><td>Playwright &nbsp;/&nbsp; UiPath</td></tr>
+  <tr><td><b>Tools</b></td><td>Git &nbsp;/&nbsp; Docker &nbsp;/&nbsp; Jira</td></tr>
+</table>
 
-## 🌻 A little about me
+<br>
 
-I love technology that creates real impact, collaborative environments, and products designed with empathy.
+### Selected work
 
-Outside coding, you'll probably find me exploring cities, reading, crocheting, or appreciating good design.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/anabxms/num-li"><b>Num Li</b></a><br>
+      <sub>Administração de clubes do livro: biblioteca permanente, votação, encontros e um anuário anual. Monorepo TypeScript de ponta a ponta.</sub><br><br>
+      <code>Next.js</code> <code>Fastify</code> <code>PostgreSQL</code> <code>Prisma</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/anabxms/milheirinho"><b>Milheirinho</b></a><br>
+      <sub>Calcula se vale a pena comprar, transferir ou emitir com milhas, juntando promoções e o custo real da carteirinha.</sub><br><br>
+      <code>Next.js</code> <code>Prisma</code> <code>Playwright</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" colspan="2">
+      <a href="https://github.com/anabxms/cineminha"><b>Cinemoreco</b></a><br>
+      <sub>Clube de cinema mensal pra duas pessoas: tema sorteado, filme escolhido, avaliação, ranking e histórico.</sub><br><br>
+      <code>Next.js</code> <code>Prisma</code> <code>Tailwind CSS</code>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/anabxms/) &nbsp;·&nbsp; [Behance](https://www.behance.net/abxms) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/anabia.jpg/) &nbsp;·&nbsp; [E-mail](mailto:anabxms@gmail.com)
