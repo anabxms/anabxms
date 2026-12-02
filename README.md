@@ -2,9 +2,9 @@
 
 Software engineer from Brazil, building digital products at the intersection of engineering, automation and product thinking.
 
-I'm drawn to the part of a product nobody sees from the outside — how the data is modeled, how auth actually works, what happens when something fails. Most of what's here started as a real problem I wanted to solve, for people I know.
+I'm drawn to the part of a product nobody sees from the outside: how the data is modeled, how auth actually works, what happens when something fails. Most of what's here started as a real problem I wanted to solve, for people I know.
 
-**Now:** working on [Num Li](https://github.com/anabxms/num-li), a platform for book clubs, and on [Milheirinho](https://github.com/anabxms/milheirinho), a tool that decides whether it's worth buying or transferring airline miles.
+**Now:** building [Num Li](https://github.com/anabxms/num-li), a platform for book clubs.
 
 <br>
 
@@ -37,10 +37,15 @@ I'm drawn to the part of a product nobody sees from the outside — how the data
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" colspan="2">
+    <td width="50%" valign="top">
       <a href="https://github.com/anabxms/cineminha"><b>Cinemoreco</b></a><br>
       <sub>Clube de cinema mensal pra duas pessoas: tema sorteado, filme escolhido, avaliação, ranking e histórico.</sub><br><br>
       <code>Next.js</code> <code>Prisma</code> <code>Tailwind CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/anabxms/bichano"><b>Bichano</b></a><br>
+      <sub>Diário de acompanhamento de pet: peso, consultas, exames, vacinas e medicações, com acesso somente-leitura pra veterinário.</sub><br><br>
+      <code>Next.js</code> <code>Prisma</code> <code>Vercel Blob</code>
     </td>
   </tr>
 </table>
